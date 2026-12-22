@@ -1,3 +1,3 @@
 # Eine URL pro Zeile. Zeilen mit # werden ignoriert.
-# Ersetze die folgende Zeile durch deine echte Website-URL, sobald sie online ist:
-# https://DEIN-GITHUB-NAME.github.io/fixfertig/
+# Kunden-Websites hier ergänzen, sobald sie online sind.
+https://webair10-maker.github.io/fixfertig/
