@@ -1,2 +1,3 @@
 User-agent: *
 Disallow: /demos/
+Sitemap: https://webair10-maker.github.io/fixfertig/sitemap.xml
